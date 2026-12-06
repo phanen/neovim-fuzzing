@@ -1,0 +1,47 @@
+{
+  "runtime": {
+    "asan_options": "detect_leaks=0:abort_on_error=1:symbolize=0:allocator_may_return_null=1:soft_rss_limit_mb=8192",
+    "nvim": {
+      "binary_sha256": "73acc9d4ee33f049b71b2e2bb43f7f2473280569818be937eb6a684e117df2c5",
+      "version_line": "nightly-1655-g9ac77ca701-dirty",
+      "branch": "master",
+      "rev": "9ac77ca701"
+    },
+    "capture_rounds": 25,
+    "afl_fuzz": {
+      "binary_sha256": "4e52ce731449b72d7a1eaa111505f1c4657f80b655deb5de942329dc8e87e9f1",
+      "version": "afl-fuzz++5.04a",
+      "patches": [
+        {
+          "path": "patches/afl-forkserver.c.patch",
+          "sha256": "44a0daee9b0304d83ce99df49650aa9be611d7c13e9afd427981f1bd25f81e29"
+        }
+      ]
+    }
+  },
+  "asan_in_repros": 0,
+  "saved_crashes": 3,
+  "date": "2026-12-06_062950",
+  "ts": "2026-12-06T06:29:50Z",
+  "duration": "3600s",
+  "reporos_generated": 0,
+  "reporos": [
+    {
+      "id": "id_000000_sig_09_src_000003_time_1814704_execs_5470_op_havoc_rep_5",
+      "size_bytes": 1039,
+      "asan_lines": 0,
+      "kind": "raw",
+      "rounds": 0,
+      "crash_file": "afl-findings/daily-2026-12-06/default/crashes/id:000000,sig:09,src:000003,time:1814704,execs:5470,op:havoc,rep:5"
+    },
+    {
+      "id": "id_000001_sig_09_src_000003_time_1844853_execs_5473_op_havoc_rep_6",
+      "size_bytes": 1045,
+      "asan_lines": 0,
+      "kind": "raw",
+      "rounds": 0,
+      "crash_file": "afl-findings/daily-2026-12-06/default/crashes/id:000001,sig:09,src:000003,time:1844853,execs:5473,op:havoc,rep:6"
+    }
+  ],
+  "repo_rev": "dca9d5b"
+}
