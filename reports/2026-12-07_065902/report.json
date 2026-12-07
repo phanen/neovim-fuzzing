@@ -1,0 +1,47 @@
+{
+  "ts": "2026-12-07T06:59:02Z",
+  "duration": "3600s",
+  "reporos_generated": 2,
+  "reporos": [
+    {
+      "size_bytes": 28314,
+      "asan_lines": 0,
+      "kind": "full",
+      "rounds": 25,
+      "id": "id_000000_sig_06_src_000006_time_2718890_execs_15295_op_havoc_rep_4",
+      "crash_file": "afl-findings/daily-2026-12-07/default/crashes/id:000000,sig:06,src:000006,time:2718890,execs:15295,op:havoc,rep:4"
+    },
+    {
+      "size_bytes": 61213,
+      "asan_lines": 0,
+      "kind": "full",
+      "rounds": 25,
+      "id": "id_000001_sig_06_src_000006_time_3098005_execs_17395_op_havoc_rep_4",
+      "crash_file": "afl-findings/daily-2026-12-07/default/crashes/id:000001,sig:06,src:000006,time:3098005,execs:17395,op:havoc,rep:4"
+    }
+  ],
+  "repo_rev": "02ea23f",
+  "runtime": {
+    "nvim": {
+      "version_line": "nightly-1660-g3e038128f5-dirty",
+      "branch": "master",
+      "rev": "3e038128f5",
+      "binary_sha256": "665a6ea739f24837ad629a496ce0de94ac5ddc8b8950815bb8b14705fa66cb33"
+    },
+    "capture_rounds": 25,
+    "afl_fuzz": {
+      "binary_sha256": "4e52ce731449b72d7a1eaa111505f1c4657f80b655deb5de942329dc8e87e9f1",
+      "version": "afl-fuzz++5.04a",
+      "patches": [
+        {
+          "path": "patches/afl-forkserver.c.patch",
+          "sha256": "44a0daee9b0304d83ce99df49650aa9be611d7c13e9afd427981f1bd25f81e29"
+        }
+      ]
+    },
+    "asan_options": "detect_leaks=0:abort_on_error=1:symbolize=0:allocator_may_return_null=1:soft_rss_limit_mb=8192"
+  },
+  "date": "2026-12-07_065902",
+  "saved_crashes": 3,
+  "asan_in_repros": 0
+}
