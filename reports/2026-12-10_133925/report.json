@@ -1,0 +1,39 @@
+{
+  "asan_in_repros": 0,
+  "saved_crashes": 2,
+  "repo_rev": "7ca3978",
+  "date": "2026-12-10_133925",
+  "ts": "2026-12-10T13:39:25Z",
+  "duration": "3600s",
+  "reporos_generated": 0,
+  "reporos": [
+    {
+      "size_bytes": 1072,
+      "kind": "raw",
+      "rounds": 0,
+      "crash_file": "afl-findings/daily-2026-12-10/default/crashes/id:000000,sig:09,src:000000,time:1971259,execs:12252,op:havoc,rep:14",
+      "asan_lines": 0,
+      "id": "id_000000_sig_09_src_000000_time_1971259_execs_12252_op_havoc_rep_14"
+    }
+  ],
+  "runtime": {
+    "nvim": {
+      "version_line": "nightly-1685-ga130e44f5a-dirty",
+      "branch": "master",
+      "rev": "a130e44f5a",
+      "binary_sha256": "8dd611424bbb98ec87fcbcce8f82cca73d6c8dc54ea098e3aa47665c9a4a1bd9"
+    },
+    "capture_rounds": 25,
+    "afl_fuzz": {
+      "patches": [
+        {
+          "sha256": "44a0daee9b0304d83ce99df49650aa9be611d7c13e9afd427981f1bd25f81e29",
+          "path": "patches/afl-forkserver.c.patch"
+        }
+      ],
+      "version": "afl-fuzz++5.04a",
+      "binary_sha256": "4e52ce731449b72d7a1eaa111505f1c4657f80b655deb5de942329dc8e87e9f1"
+    },
+    "asan_options": "detect_leaks=0:abort_on_error=1:symbolize=0:allocator_may_return_null=1:soft_rss_limit_mb=8192"
+  }
+}
